@@ -1,0 +1,5 @@
+ABSTRACT
+
+
+
+Robots/machine are rapidly evolving from factory work to our daily living needs. As we know human eyes are tend to be attracted by fancy things around. Machine are capable of performing multi-task, they are better equipped to communicate through movement. We like to decorate our things way better than they actually look. There are several machines in market which makes art on the cylindrical objects which are way fancy then the real one's. These machines are very useful to people who like to decorate there fancy objects like cylinder of size(width 3-inch and length of 30cm). This machine is user friendly, portable and easy to use. It performs effectively on the programming function.  Designs are drawn on a cylindrical objects by a particular program.  It uses various mechanisms such as it works on two stepper motor one for the rotation of cylinder and other for the linear movement of drawing head with the help of timing belt. It draws various patterns on the cylindrical objects as we have programmed it
