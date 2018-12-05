@@ -19,6 +19,7 @@ ii .Movement of the drawing head is done by using conveyor belt mechanism. Pen h
 4.Make a ready test plan.
 Rotation of dc motor followed by conveyor belt mechanism for the movement of the drawing head.
  4.Required electronic Circuit Diagram:
+![](https://user-images.githubusercontent.com/42511407/49501477-f2fa2f80-f898-11e8-913a-41b0da7a7e98.png)
 
 
 
