@@ -4,3 +4,4 @@ PROBLEM DEFINITION:To build a portable and flexible machine to draw patterns on 
 ![](https://user-images.githubusercontent.com/42511407/49497193-cdb3f400-f88d-11e8-8988-0f1efd964b68.png)
 ![](https://user-images.githubusercontent.com/42511407/49497329-26838c80-f88e-11e8-95c7-c3f39f287cb4.png)
 ![](https://user-images.githubusercontent.com/42511407/49497415-6480b080-f88e-11e8-9e54-da009d4e7484.png)
+![](https://user-images.githubusercontent.com/42511407/49497632-e4a71600-f88e-11e8-98c6-088637048ea5.png)
