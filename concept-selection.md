@@ -10,3 +10,8 @@ CONCEPT SELECTION ::
 
 
 Based on the total score we have selected the below concept.
+
+
+
+
+![](https://user-images.githubusercontent.com/42511407/49502245-b16a8400-f89a-11e8-9aaa-b80a21a17165.png)
