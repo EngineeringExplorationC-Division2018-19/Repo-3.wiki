@@ -1,0 +1,14 @@
+Sprint 3:
+1.	Connections of the auduino
+Tasks:
+I.	Identify major sub System.
+1.	Interaction of Arduino with  stepper motors.
+2.	Programming to relate.
+     II. Identify interaction aspects.
+1.	starting of the motor after receiving signal from control unit..
+
+Other subsystem starts there work after receiving the signals from Arduino.
+
+III. Detailing of the identifying sub system.
+
+1.Both the  Stepper motors starts working after receiving the signals from the user as given in the program. Due to the rotation of the motors linear movement of the drawing  head and the rotational movement of the cylinder takes place
