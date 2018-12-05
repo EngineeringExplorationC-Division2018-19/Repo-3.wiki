@@ -75,7 +75,7 @@ Mainly on these
 
 
 
-Estimation cost for the existing solution:-20,000/-
+Estimation cost for the existing solution:-8,000/-
 
 Direct solution:-
 * Is to draw by hands.
