@@ -42,6 +42,9 @@ We can find , ready to assembly kit in
 8.	Wires and cables: for joining the motors and power source and circuit board with motors.
 9.	Metal bars: for making the sketching arm
 10.	Conveyor rode for movement for moment of arm 
+
+
+
 	
 
 
