@@ -35,21 +35,15 @@ We can find , ready to assembly kit in
 4.	Holders or clamps: at the end of the arm to hold the pen or sketch .
 5.	Circuit boards: for running the sensors and coordinating the movement of the motor attached to the cylinder and the motors rotating the arms to get some designs(arduino mega 2560)                                                 
 6.	Gears: for the movement of the arms.      
-                                    
-                                               Gears 
-
 7.	Mounting clips or holders: for placing the cylindrical  objects
 8.	Wires and cables: for joining the motors and power source and circuit board with motors.
 9.	Metal bars: for making the sketching arm
 10.	Conveyor rode for movement for moment of arm 
 
+![](https://user-images.githubusercontent.com/42415282/49501332-9b5bc400-f898-11e8-9a4d-58ce5ddd0899.png)
 
 
 	
-
-
-
-
 
 Materials on which it can print:
 Mainly on these 
