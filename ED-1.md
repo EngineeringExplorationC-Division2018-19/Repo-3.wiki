@@ -26,16 +26,14 @@ We can find , ready to assembly kit in
 ### Components required:-
 1.	TWO motors: one motors for the rotation of the cylindrical objects and another ONE for movements of the head(pen holder) (mainly to and fro) .
 
-                                                            ![](https://user-images.githubusercontent.com/42415282/49500339-7fefb980-f896-11e8-9539-3215b296ec8b.png)
+          ![](https://user-images.githubusercontent.com/42415282/49500339-7fefb980-f896-11e8-9539-3215b296ec8b.png)
 
                                                        Servo motors                
+
 2.	Colour detecting sensors: these will be used to figure out the boundaries of the cylinder, so that they can stop sketching after they move out of the cylinder.
 3.	Nut and bolts: for fixing the arms and other components together.
 4.	Holders or clamps: at the end of the arm to hold the pen or sketch .
-5.	Circuit boards: for running the sensors and coordinating the movement of the motor attached to the cylinder and the motors rotating the arms to get some designs.
-
-
-                                             PCB (  printed circuit board )                                                   
+5.	Circuit boards: for running the sensors and coordinating the movement of the motor attached to the cylinder and the motors rotating the arms to get some designs(arduino mega 2560)                                                 
 6.	Gears: for the movement of the arms.      
                                     
                                                Gears 
