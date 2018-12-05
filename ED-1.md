@@ -26,7 +26,7 @@ We can find , ready to assembly kit in
 ### Components required:-
 1.	TWO motors: one motors for the rotation of the cylindrical objects and another ONE for movements of the head(pen holder) (mainly to and fro) .
 
-![](https://user-images.githubusercontent.com/42415282/49500339-7fefb980-f896-11e8-9539-3215b296ec8b.png)
+                                                            ![](https://user-images.githubusercontent.com/42415282/49500339-7fefb980-f896-11e8-9539-3215b296ec8b.png)
 
                                                        Servo motors                
 2.	Colour detecting sensors: these will be used to figure out the boundaries of the cylinder, so that they can stop sketching after they move out of the cylinder.
