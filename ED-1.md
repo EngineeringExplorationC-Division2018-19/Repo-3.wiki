@@ -4,16 +4,8 @@
 
 Existing solutions:-
 1.	CNC drawing machine :-
+
 ![](https://user-images.githubusercontent.com/42415282/49499794-158a4980-f895-11e8-8571-5627227636d4.png)
-
-
-
-
-
-
-
-
-
 
 
 
