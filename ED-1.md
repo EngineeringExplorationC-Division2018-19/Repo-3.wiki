@@ -42,4 +42,49 @@ We can find , ready to assembly kit in
 ### Components required:-
 1.	TWO motors: one motors for the rotation of the cylindrical objects and another ONE for movements of the head(pen holder) (mainly to and fro) .
 
+                                                       Servo motors                
+2.	Colour detecting sensors: these will be used to figure out the boundaries of the cylinder, so that they can stop sketching after they move out of the cylinder.
+3.	Nut and bolts: for fixing the arms and other components together.
+4.	Holders or clamps: at the end of the arm to hold the pen or sketch .
+5.	Circuit boards: for running the sensors and coordinating the movement of the motor attached to the cylinder and the motors rotating the arms to get some designs.
+
+
+                                             PCB (  printed circuit board )                                                   
+6.	Gears: for the movement of the arms.      
+                                    
+                                               Gears 
+
+7.	Mounting clips or holders: for placing the cylindrical  objects
+8.	Wires and cables: for joining the motors and power source and circuit board with motors.
+9.	Metal bars: for making the sketching arm
+10.	Conveyor rode for movement for moment of arm 
+	
+
+
+
+
+
+Materials on which it can print:
+Mainly on these 
+* wood,
+* Ceramic,
+* PVC,
+* Cardboard,
+* Metal,
+* Glass. 
+
+
+
+Estimation cost for the existing solution:-20,000/-
+
+Direct solution:-
+* Is to draw by hands.
+* By tracing.
+* By frame printing.
+* Or by splashing some colours to get some attractive pattern 
+
+
+Reference:-
+
+
 
