@@ -3,7 +3,8 @@
    Need statement:- Style and pattern on a flower vase, bottle, glass, etc., are to be created on a cylindrical objects. There is a need for a mechanic which automation the process. 	
 
 Existing solutions:-
-1.	CNC drawing machine :-
+1.	CNC drawing machine 
+![](https://user-images.githubusercontent.com/42415282/49499794-158a4980-f895-11e8-8571-5627227636d4.png)
 
 
 
