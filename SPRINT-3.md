@@ -24,5 +24,8 @@ IV.	  Make a test plane .
 circuit diagram 
 
 
+![](https://user-images.githubusercontent.com/42415282/49570191-04f0d680-f95c-11e8-9ffe-dcfc68cab91e.png)
+
+
 
 
