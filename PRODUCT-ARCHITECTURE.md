@@ -8,3 +8,13 @@
 2. Component Flowchart
 
 ![](https://user-images.githubusercontent.com/42415282/49562219-876b9d00-f940-11e8-8af7-756da3758a5a.png)
+
+
+
+3.List of subsystems:
+
+* Rotational unit for cylindrical object
+* Sketching/ printing unit
+* Control unit
+* Frame/Base
+* Power source
