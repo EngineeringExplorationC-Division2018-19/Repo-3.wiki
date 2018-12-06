@@ -19,3 +19,10 @@ IV.	  Make a test plane .
  the signals in the form of the  Arduino program.
 
 
+
+
+circuit diagram 
+
+
+
+
