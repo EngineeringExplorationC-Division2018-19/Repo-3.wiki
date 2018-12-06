@@ -23,4 +23,6 @@ Rotation of dc motor followed by conveyor belt mechanism for the movement of the
 
 flow chart:-
 
+![](https://user-images.githubusercontent.com/42415282/49571376-14255380-f95f-11e8-9a35-f4bd6f3f8f08.png)
+
 
