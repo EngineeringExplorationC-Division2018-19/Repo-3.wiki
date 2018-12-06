@@ -30,6 +30,11 @@ IV.	  Make a test plane .
 2.	Rotation of the motor and the cylindrical holder.
 
 
+v. Flow chart:-
+
+![](https://user-images.githubusercontent.com/42415282/49572105-0c66ae80-f961-11e8-9556-b7d592520f44.png)
+
+
 
 
 
