@@ -19,6 +19,11 @@
 * Frame/Base
 * Power source
 
+   we have used 
+* ardunio
+* nemo 17 stepper motor
+* L298 driver
+
 
 4. Interaction between sub-systems :
 
