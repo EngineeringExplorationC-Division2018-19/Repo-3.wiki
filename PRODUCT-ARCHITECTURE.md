@@ -6,3 +6,5 @@
 
 
 2. Component Flowchart
+
+![](https://user-images.githubusercontent.com/42415282/49562219-876b9d00-f940-11e8-8af7-756da3758a5a.png)
