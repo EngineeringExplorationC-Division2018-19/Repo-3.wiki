@@ -1,4 +1,4 @@
-Sprint:2:System of drawing head:
+System of drawing head:
 INPUTS:
 Subsystems
 1.Movement of drawing head.
