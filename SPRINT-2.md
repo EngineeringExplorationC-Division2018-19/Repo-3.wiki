@@ -18,3 +18,9 @@ ii .Movement of the drawing head is done by using conveyor belt mechanism. Pen h
 
 4.Make a ready test plan.
 Rotation of dc motor followed by conveyor belt mechanism for the movement of the drawing head.
+
+
+
+flow chart:-
+
+
