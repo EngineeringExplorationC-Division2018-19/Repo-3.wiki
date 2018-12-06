@@ -18,3 +18,7 @@
 * Control unit
 * Frame/Base
 * Power source
+
+
+4. Interaction between sub-systems :
+https://user-images.githubusercontent.com/42415282/49562611-4ffdf000-f942-11e8-8b92-cc3794eda32a.png
